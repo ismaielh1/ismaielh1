@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Ismail&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="Gradient wave banner with Ismail's name" />
 
-<a href="https://github.com/ismaielh1"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer;Flutter+%26+Dart+Developer;Currently+learning+React" alt="Animated text: Software Developer, Flutter and Dart Developer, Currently learning React" /></a>
+<a href="https://github.com/ismaielh1"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Developer;Flutter+%26+Dart+Developer;Learning+HTML%2C+CSS+%26+JavaScript;Building+my+way+to+React" alt="Animated text: Software Developer, Flutter and Dart Developer, learning HTML, CSS, and JavaScript, building my way to React" /></a>
 
-### Software Developer · Flutter & Dart · Learning React
+### Software Developer · Flutter & Dart · Learning the Web
 
 Building useful apps and always exploring what I can create next.
 
@@ -20,7 +20,7 @@ Building useful apps and always exploring what I can create next.
 
 - 👨‍💻 Software developer and Informatics Engineer.
 - 📱 I build mobile apps with **Flutter and Dart**.
-- ⚛️ Currently learning **React** and growing my front-end skills.
+- 🌐 Currently learning the front-end path: **HTML, CSS, and JavaScript**, then **React**.
 - 🧰 Also work with **Python**, and have some experience with **C++, C#, and Java**.
 - 🌱 Always learning and building practical projects.
 
@@ -28,7 +28,7 @@ Building useful apps and always exploring what I can create next.
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=flutter,dart,python,react,js,cpp,cs,java,supabase,git,github&perline=6)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=flutter,dart,python,html,css,js,react,cpp,cs,java,supabase,git,github&perline=7)](https://skillicons.dev)
 
 </div>
 
